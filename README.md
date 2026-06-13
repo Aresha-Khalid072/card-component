@@ -1,16 +1,30 @@
-# React + Vite
+🃏 React Card Component
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A clean, reusable Card component built with React and styled using Tailwind CSS. Easily customizable via props to display different sceneries, images, and button labels.
 
-Currently, two official plugins are available:
+📦 Components
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Card
 
-## React Compiler
+A visually appealing card component that displays an image, a scenery label, a title, a short description, and a call-to-action button.
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
 
-## Expanding the ESLint configuration
+🎨 Built With
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+
+React — UI library
+Tailwind CSS — Utility-first styling
+Unsplash — Free stock images
+
+
+
+📌 Notes
+
+
+The card's title ("Mountain Peaks") and description text are currently hardcoded inside Card.jsx. You can easily extend the component by adding title and description props for full flexibility.
+
+
+
+📄 License
+
+MIT — free to use and modify.
